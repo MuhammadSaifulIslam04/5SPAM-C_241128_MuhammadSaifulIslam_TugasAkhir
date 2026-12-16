@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">Toko ATK</string>
+
+    <!-- Login & Register -->
+    <string name="title_login">Selamat Datang</string>
+    <string name="subtitle_login">Silakan masuk ke akun Toko ATK Anda</string>
+    <string name="title_register">Daftar Akun Baru</string>
+    <string name="subtitle_register">Lengkapi data pendaftaran berikut</string>
+
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Konfirmasi Password</string>
+    <string name="label_nama_lengkap">Nama Lengkap</string>
+
+    <string name="btn_login">MASUK</string>
+    <string name="btn_register">DAFTAR</string>
+    <string name="btn_logout">Logout</string>
+
+    <string name="link_to_register">Belum punya akun? Daftar</string>
+    <string name="link_to_login">Sudah punya akun? Login</string>
+
+    <!-- Dashboard -->
+    <string name="greeting">Halo, %1$s</string>
+    <string name="subtitle_dashboard">Selamat bekerja di Toko ATK</string>
+    <string name="section_summary">Ringkasan Hari Ini</string>
+    <string name="section_menu">Menu Utama</string>
+
+    <string name="summary_total_barang">Total Jenis Barang</string>
+    <string name="summary_sales_today">Penjualan Hari Ini</string>
+
+    <string name="menu_barang">Data Barang</string>
+    <string name="menu_barang_desc">Kelola stok &amp; harga barang</string>
+    <string name="menu_kategori">Data Kategori</string>
+    <string name="menu_kategori_desc">Kelola kategori alat tulis</string>
+    <string name="menu_transaksi">Transaksi Baru</string>
+    <string name="menu_transaksi_desc">Catat penjualan barang</string>
+    <string name="menu_riwayat">Riwayat Transaksi</string>
+    <string name="menu_riwayat_desc">Lihat laporan transaksi</string>
+
+    <!-- Kategori & Barang Form & List -->
+    <string name="title_kategori">Data Kategori</string>
+    <string name="title_barang">Data Barang</string>
+    <string name="title_add_kategori">Tambah Kategori</string>
+    <string name="title_edit_kategori">Ubah Kategori</string>
+    <string name="title_add_barang">Tambah Barang</string>
+    <string name="title_edit_barang">Ubah Barang</string>
+
+    <string name="label_nama_kategori">Nama Kategori</string>
+    <string name="label_nama_barang">Nama Barang</string>
+    <string name="label_harga_barang">Harga (Rp)</string>
+    <string name="label_stok_barang">Jumlah Stok</string>
+    <string name="label_pilih_kategori">Kategori</string>
+    <string name="label_stok">Stok: %1$d</string>
+    <string name="hint_search_barang">Cari barang...</string>
+
+    <!-- Transaksi Baru & Riwayat -->
+    <string name="title_transaksi_baru">Transaksi Baru</string>
+    <string name="title_riwayat_transaksi">Riwayat Transaksi</string>
+    <string name="title_detail_transaksi">Detail Transaksi</string>
+
+    <string name="label_pilih_barang">Pilih Barang</string>
+    <string name="label_jumlah">Jumlah</string>
+    <string name="label_keranjang">Keranjang Belanja</string>
+    <string name="label_total_bayar">Total Pembayaran</string>
+    <string name="label_kasir">Kasir: %1$s</string>
+    <string name="label_trx_id">No. Transaksi #%1$d</string>
+
+    <string name="btn_tambah_keranjang">TAMBAH KE KERANJANG</string>
+    <string name="btn_proses_transaksi">SIMPAN TRANSAKSI</string>
+
+    <string name="err_stok_insufficient">Stok barang tidak mencukupi (Tersedia: %1$d)</string>
+    <string name="err_jumlah_invalid">Jumlah harus lebih dari 0</string>
+    <string name="err_cart_empty">Keranjang belanja masih kosong</string>
+    <string name="err_barang_empty">Silakan pilih barang</string>
+    <string name="msg_transaksi_success">Transaksi berhasil disimpan!</string>
+    <string name="msg_transaksi_deleted">Transaksi berhasil dihapus</string>
+    <string name="msg_confirm_delete_transaksi">Apakah Anda yakin ingin menghapus transaksi #%1$d?</string>
+    <string name="msg_empty_riwayat">Belum ada riwayat transaksi</string>
+
+    <string name="btn_simpan">SIMPAN</string>
+    <string name="btn_batal">BATAL</string>
+    <string name="btn_tutup">TUTUP</string>
+    <string name="label_daftar_barang_beli">Daftar Barang Beli</string>
+
+    <!-- Validation & Messages -->
+    <string name="err_empty_field">Kolom ini tidak boleh kosong</string>
+    <string name="err_kategori_empty">Silakan pilih kategori</string>
+    <string name="err_invalid_number">Nilai harus berupa angka yang valid</string>
+    <string name="err_password_not_match">Konfirmasi password tidak cocok</string>
+    <string name="err_username_exists">Username sudah terdaftar</string>
+    <string name="err_login_failed">Username atau password salah</string>
+
+    <string name="msg_register_success">Pendaftaran berhasil, silakan login</string>
+    <string name="msg_login_success">Selamat datang kembali!</string>
+    <string name="msg_logout_confirm">Apakah Anda yakin ingin keluar?</string>
+    <string name="msg_empty_data">Belum ada data</string>
+    <string name="msg_empty_kategori">Belum ada data kategori</string>
+    <string name="msg_empty_barang">Belum ada data barang</string>
+
+    <string name="msg_kategori_saved">Kategori berhasil disimpan</string>
+    <string name="msg_kategori_updated">Kategori berhasil diperbarui</string>
+    <string name="msg_kategori_deleted">Kategori berhasil dihapus</string>
+    <string name="msg_confirm_delete_kategori">Apakah Anda yakin ingin menghapus kategori \"%1$s\"?</string>
+
+    <string name="msg_barang_saved">Barang berhasil disimpan</string>
+    <string name="msg_barang_updated">Barang berhasil diperbarui</string>
+    <string name="msg_barang_deleted">Barang berhasil dihapus</string>
+    <string name="msg_confirm_delete_barang">Apakah Anda yakin ingin menghapus barang \"%1$s\"?</string>
+
+    <!-- Dialog buttons -->
+    <string name="yes">Ya</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+</resources>
